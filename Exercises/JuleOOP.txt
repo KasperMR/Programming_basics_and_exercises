@@ -1,0 +1,49 @@
+The goal of this exercise is to implement a system that models a ChristmasTree decorated with multiple Ornaments. 
+The ChristmasTree will have a height and will contain a series of branches. 
+Each branch can hold multiple ornaments, and the ornaments are described by type, material, and color. 
+The system should allow for adding ornaments to the tree and displaying the tree's current decoration in a readable format.
+
+Objectives:
+ChristmasTree Class: The ChristmasTree class represents a tree with a specified height. 
+The tree consists of multiple branches, where each branch can hold a list of ornaments.
+
+Ornament Class: The Ornament class represents an ornament that can be placed on the tree. 
+An ornament has three properties:
+Type: The type of the ornament (e.g., bauble, star, etc.).
+Material: The material the ornament is made of (e.g., glass, plastic, etc.).
+Color: The color of the ornament (e.g., red, green, blue, etc.).
+
+Tree Decoration Logic: The tree should allow the placement of ornaments on branches based on the tree height. 
+Each branch has an unlimited size, but the height of the christmas tree should be fixed once initialized
+
+Output: After decorating the tree, the system should be able to display the current ornaments on the tree, formatted in a human-readable way.
+
+Functional Requirements:
+
+All variables should be kept private
+
+ChristmasTree Class:
+The ChristmasTree should have a height property, which is provided during instantiation.
+The tree should maintain an array of branches, each made up of a list of ornaments
+The AddOrnament method should allow ornaments to be added to the tree, specifying which branch (height level) to place the ornament on.
+The ToString method should return a string that represents the current state of the tree, with the ornaments placed on their respective branches.
+	Use the "\n" escape character to create a new line inside the string
+
+
+Ornament Class:
+The Ornament class should have three properties: type, material, and color.
+The ToString method should return a string in the format: "a <color> <material> <type>", 
+where <color>, <material>, and <type> are the properties of the ornament.
+
+
+Decorating the Tree:
+A loop should be used to decorate the tree, where the number of ornaments on each branch should increase as the tree height increases. For example:
+For a tree of height 5, branch 0 will have 0 ornaments, branch 1 will have 1 ornament, branch 2 will have 2 ornaments, and so on.
+The same ornament may be added multiple times as needed.
+Alternatively, create an array of ornaments and pick them at random, 
+or even arrays of possible ornament parameters to generate new ornaments to add to the tree
+
+
+Output:
+The final output should list the ornaments placed on each branch. Each branch should be displayed on a new line, 
+showing the ornaments in the order they were added.
