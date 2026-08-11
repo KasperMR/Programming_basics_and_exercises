@@ -27,7 +27,7 @@ iAmAString += " but now im adding more";
 //the above line is functionally identical to
 iAmAString = iAmAString + " but now im adding more";
 //you can also use -= when working with number variables
-
+Console.WriteLine(iAmAString);
 //There are many variable types, but the ones you will be mostly working with are:
 //bool (boolean (true false))
 //int (integer (whole number))
@@ -40,6 +40,8 @@ iAmAString = iAmAString + " but now im adding more";
 //1
 
 //ask the user for their name and age using 2 sets of Console.WriteLine and Console.ReadLine commands, and save the responses in appropriate variables
+//Console.ReadLine() gets a users text input in the console when they press enter and gives it to the program in a string format.
+//if you need to do anything with the input, you need to save it into a string variable for future reference, otherwise the result is simply thrown away
 //i.e.
 
 Console.WriteLine("What is your favorite animal");
