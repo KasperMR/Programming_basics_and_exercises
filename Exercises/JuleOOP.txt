@@ -4,8 +4,8 @@ Each branch can hold multiple ornaments, and the ornaments are described by type
 The system should allow for adding ornaments to the tree and displaying the tree's current decoration in a readable format.
 
 Objectives:
-ChristmasTree Class: The ChristmasTree class represents a tree with a specified height. 
-The tree consists of multiple branches, where each branch can hold a list of ornaments.
+ChristmasTree Class: The ChristmasTree class represents a tree, with a fixed number of branches,
+where each branch can hold a list of ornaments.
 
 Ornament Class: The Ornament class represents an ornament that can be placed on the tree. 
 An ornament has three properties:
